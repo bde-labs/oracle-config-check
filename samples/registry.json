@@ -1,0 +1,14 @@
+{
+  "feeds": [
+    {"id": "ALPHA-USD", "kind": "chainlink", "chain_id": 1, "base": "ALPHA", "quote": "USD", "decimals": 8, "heartbeat_s": 3600},
+    {"id": "CBX-ETH", "kind": "chainlink", "chain_id": 1, "base": "CBX", "quote": "ETH", "decimals": 18, "heartbeat_s": 86400},
+    {"id": "ETH-USD", "kind": "chainlink", "chain_id": 1, "base": "ETH", "quote": "USD", "decimals": 8, "heartbeat_s": 3600},
+    {"id": "PY-ALPHA-USD", "kind": "pyth", "chain_id": 1, "base": "ALPHA", "quote": "USD", "expo": -8},
+    {"id": "ALPHA-USD-L2", "kind": "chainlink", "chain_id": 4242, "base": "ALPHA", "quote": "USD", "decimals": 8, "heartbeat_s": 3600},
+    {"id": "BETA-USD-L2B", "kind": "chainlink", "chain_id": 4343, "base": "BETA", "quote": "USD", "decimals": 8, "heartbeat_s": 3600},
+    {"id": "TOKA-USD-OLD", "kind": "chainlink", "chain_id": 7001, "base": "TOKA", "quote": "USD", "decimals": 6, "heartbeat_s": 600, "deprecated_after": "2026-12-15"},
+    {"id": "TOKA-USD-NEW", "kind": "chainlink", "chain_id": 7001, "base": "TOKA", "quote": "USD", "decimals": 10, "heartbeat_s": 600}
+  ],
+  "l2_chain_ids": [4242, 4343],
+  "l2_sequencer_feeds": {"4242": "SEQ-4242"}
+}

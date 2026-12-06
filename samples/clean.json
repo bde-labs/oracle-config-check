@@ -1,0 +1,20 @@
+{
+  "markets": [
+    {
+      "market": "CBX-USD",
+      "chain_id": 1,
+      "unit": "USD",
+      "path": [
+        {"feed": "CBX-ETH", "declared_decimals": 18, "max_age_s": 90000},
+        {"feed": "ETH-USD", "declared_decimals": 8, "max_age_s": 3600}
+      ]
+    },
+    {
+      "market": "ALPHA-USD-L2",
+      "chain_id": 4242,
+      "unit": "USD",
+      "path": [{"feed": "ALPHA-USD-L2", "declared_decimals": 8, "max_age_s": 3600}],
+      "sequencer": {"feed": "SEQ-4242", "grace_s": 3600}
+    }
+  ]
+}

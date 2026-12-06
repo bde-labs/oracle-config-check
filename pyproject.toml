@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oracle-config-check"
+version = "0.1.0"
+description = "Check offline oracle configuration files for common wiring errors."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ['oracle', 'configuration', 'defi', 'lint', 'cli']
+classifiers = ["Programming Language :: Python :: 3", "Operating System :: OS Independent", "Topic :: Software Development :: Quality Assurance"]
+dependencies = []
+
+[project.scripts]
+oracle-config-check = "oracle_config_check.cli:main_cli"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/oracle-config-check"
+Repository = "https://github.com/bde-labs/oracle-config-check"
+Issues = "https://github.com/bde-labs/oracle-config-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["oracle_config_check*"]
