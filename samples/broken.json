@@ -1,0 +1,28 @@
+{
+  "markets": [
+    {
+      "market": "CBX-USD",
+      "chain_id": 1,
+      "unit": "USD",
+      "path": [{"feed": "CBX-ETH", "declared_decimals": 18, "max_age_s": 90000}]
+    },
+    {
+      "market": "ALPHA-USD",
+      "chain_id": 1,
+      "unit": "USD",
+      "path": [{"feed": "ALPHA-USD", "declared_decimals": 18, "answered_in_round_check": true}]
+    },
+    {
+      "market": "TOKA-USD",
+      "chain_id": 7001,
+      "unit": "USD",
+      "path": [{"feed": "TOKA-USD-OLD", "declared_decimals": 6, "max_age_s": 600}]
+    },
+    {
+      "market": "BETA-USD-L2B",
+      "chain_id": 4343,
+      "unit": "USD",
+      "path": [{"feed": "BETA-USD-L2B", "declared_decimals": 8, "max_age_s": 100}]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+# Offline check for oracle-config-check: unit tests, then the CLI on the committed sample files.
+set -u
+cd "$(dirname "$0")" || exit 1
+export PYTHONDONTWRITEBYTECODE=1
+fail=0
+python3 -B -m unittest discover -s tests -t . || fail=1
+run() { python3 -B -m oracle_config_check --manifest "samples/$1" --registry samples/registry.json --today 2026-12-01 >/dev/null 2>&1; }
+run clean.json || { echo "expected exit 0 for samples/clean.json"; fail=1; }
+run broken.json; [ $? -eq 1 ] || { echo "expected exit 1 for samples/broken.json"; fail=1; }
+run malformed.json; [ $? -eq 2 ] || { echo "expected exit 2 for samples/malformed.json"; fail=1; }
+if [ $fail -eq 0 ]; then echo "check: ok"; else echo "check: FAILED"; fi
+exit $fail
